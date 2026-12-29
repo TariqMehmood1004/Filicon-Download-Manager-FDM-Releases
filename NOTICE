@@ -1,0 +1,23 @@
+Filicon Download Manager (FDM)
+Copyright (c) 2026 TariqMehmood1004
+
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+This notice applies to every file of the FDM source repository, except:
+
+* the third-party code in vendor/, the fonts and the other components
+  listed in THIRD_PARTY.md, which keep their own licenses;
+* the parts taken from an earlier MIT-licensed project. They stay
+  available under the MIT License, whose notice is in THIRD_PARTY.md.
+  Changes and additions to them are under the MPL 2.0.
+
+Version 1.0.0 (the tag v1.0.0) was published under the MIT License and
+stays available under it.
+
+Releases, guides and questions, also about the source code:
+https://github.com/TariqMehmood1004/Filicon-Download-Manager-FDM-Releases
+
+The license doesn't cover the name Filicon and the logo: see
+TRADEMARKS.md in the repository.

@@ -111,7 +111,7 @@ The pictures show FDM with sample downloads.
 
 Same files, same machine, every result verified by SHA-256
 ([method & full results](docs/benchmarks.md)). They are earlier measurements of the
-same download engine and have not been repeated for FDM 1.0.0:
+same download engine and have not been repeated for this version:
 
 | Scenario | curl (1 connection) | aria2c | **FDM** |
 |---|---|---|---|
